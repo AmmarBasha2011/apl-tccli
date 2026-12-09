@@ -1,20 +1,20 @@
 {
-  "name": "tccli",
-  "package": "tccli",
-  "version": "1.0.0",
-  "title": "مكتبة tccli — مكتبة tccli للغة APL للغة APL",
-  "description": "مكتبة tccli للغة APL. كلمات عربية للغة APL تلف حزمة tccli.",
-  "entry": "tccli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tccli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tccli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tccli"
+ "name": "tccli",
+ "package": "tccli",
+ "version": "1.0.0",
+ "title": "مكتبة tccli للغة APL",
+ "description": "مكتبة tccli للغة APL. كلمات عربية للغة APL تلف حزمة tccli.",
+ "entry": "tccli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tccli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tccli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tccli"
 }
