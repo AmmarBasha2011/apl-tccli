@@ -3,7 +3,7 @@
  "package": "tccli",
  "version": "1.0.0",
  "title": "مكتبة tccli للغة APL",
- "description": "مكتبة tccli للغة APL. كلمات عربية للغة APL تلف حزمة tccli.",
+ "description": "التحكّم بخدمات Tencent Cloud سطريًا بأسماء عربية: الأوامر والملفّات.",
  "entry": "tccli_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
